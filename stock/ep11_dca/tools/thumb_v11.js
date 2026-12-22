@@ -9,7 +9,7 @@ const bx=JSON.parse(fs.readFileSync('../data/box_2011_2020.json'));
 function chartBox(){const mn=1400,mx=2650,x=70,y=190,w=640,h=240;const pts=bx.map((r,i)=>`${(x+w*i/(bx.length-1)).toFixed(1)},${(y+h-h*(r[1]-mn)/(mx-mn)).toFixed(1)}`).join(' ');
  return `<svg style="position:absolute;left:0;top:0" width="1280" height="720"><polyline points="${pts}" fill="none" stroke="#E23030" stroke-width="6" stroke-linejoin="round"/></svg>`;}
 const YR=JSON.parse(fs.readFileSync('../data/chart_data.json')).yearly.filter(d=>d.y<2026);
-function bars29(){const z=330,sc=2.9;return YR.map((d,i)=>{const v=d.dca1,hh=Math.abs(v)*sc;return `<div style="position:absolute;left:${68+i*22}px;top:${v>0?z-hh:z}px;width:16px;height:${hh}px;background:${v>0?'#22B573':'#E23030'}"></div>`}).join('')+`<div style="position:absolute;left:60px;top:${z}px;width:660px;border-top:2px solid #888"></div>`;}
+function bars29(){const z=315,sc=2.6;return YR.map((d,i)=>{const v=d.dca1,hh=Math.abs(v)*sc;return `<div style="position:absolute;left:${68+i*22}px;top:${v>0?z-hh:z}px;width:16px;height:${hh}px;background:${v>0?'#22B573':'#E23030'}"></div>`}).join('')+`<div style="position:absolute;left:60px;top:${z}px;width:660px;border-top:2px solid #888"></div>`;}
 const css=`@font-face{font-family:P;src:url(../thumbs/Pretendard-ExtraBold.woff2)}
 body{margin:0;width:1280px;height:720px;overflow:hidden;font-family:P;background:linear-gradient(160deg,#1b2a44 0%,#0a0f1a 70%)}
 .s{position:absolute;color:#fff;letter-spacing:-0.045em;line-height:1;-webkit-text-stroke:14px #000;paint-order:stroke fill;white-space:nowrap}
@@ -25,9 +25,9 @@ V1:`${screen('2026 코스피')}<div class="q">"매달 꼬박꼬박 샀는데…"
 <div class="face">😱</div>
 <div class="s" style="left:40px;top:470px;font-size:104px">적립식 1년 성적표</div>
 <div class="s" style="left:40px;top:585px;font-size:124px;color:${R}">-16.6% <span style="color:${Y}">처참</span></div>`,
-V2:`<div class="scr"></div><div style="position:absolute;left:62px;top:134px;font-size:34px;color:#333">1월 시작 1년 적립 · 1997~2025</div>${bars29()}<div class="q">새해 결심 1순위 "매달 적립식"</div>
+V2:`<div class="scr"></div><div style="position:absolute;left:62px;top:134px;font-size:34px;color:#333">1월 시작 1년 적립 · 1997~2025</div>${bars29()}<div class="q" style="left:40px;transform:none">새해 결심 1순위 "매달 적립식"</div>
 <div class="face">🫣</div>
-<div class="badge" style="left:500px;top:350px;background:${R}">11번 손실</div>
+<div class="badge" style="left:975px;top:478px;background:${R}">11번 손실</div>
 <div class="s" style="left:40px;top:470px;font-size:100px">적립식이면 무조건 번다?</div>
 <div class="s" style="left:40px;top:585px;font-size:124px"><span style="color:${Y}">29번 중</span> <span style="color:${R}">11번 잃었다</span></div>`,
 V3:`<div class="scr"></div><div style="position:absolute;left:62px;top:134px;font-size:34px;color:#333">2011.1 ~ 2020.3 코스피</div>
