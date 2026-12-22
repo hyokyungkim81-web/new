@@ -14,18 +14,19 @@
  },
  "shorts": [
   {
-   "file": "dca_s1_166.mp4",
+   "file": "dca_s1_166_cover.mp4",
    "title": "적립식이면 무조건 번다? 올해 매달 산 사람 −16.6% #적립식 #코스피 #주식",
    "desc": "본편: 코스피 30년 적립식 검증. 투자 권유 아님, 내레이션 AI 음성.",
    "related": "main",
    "thumb": "SH1.jpg"
   },
   {
-   "file": "dca_s2_29.mp4",
+   "file": "dca_s2_29_cover.mp4",
    "title": "9년 동안 111번 부었는데 −29%… 적립식 오래 하면 무조건 번다? #적립식 #코스피",
    "desc": "본편: 코스피 30년 적립식 검증. 투자 권유 아님, 내레이션 AI 음성.",
    "related": "main",
    "thumb": "SH2.jpg"
   }
- ]
+ ],
+ "shorts_thumb_note": "Studio에 쇼츠 썸네일 업로드 칸이 있으면 SH1/SH2.jpg 업로드, 없으면 영상 첫 0.3초 표지 프레임 사용"
 }
