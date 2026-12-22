@@ -1,0 +1,25 @@
+flow qs7u5QBs9NCvRGEyahd6 voice QWulBjupT2Vv5EHzQE0y eleven_v4
+s00_cold QhCBVyxAXmyzo5ZvZZvP 44
+s01_hook 8D8nrYDqXgIvC5wb1WA4 39
+s02_promise vvlLVoGMSRbXRK0RZrzq 50
+s03_disclaimer 6QJNJJAST9gcFCzMa4Gn 16
+s04_origin S304zSZqovTaMLiYsulZ 37
+s05_rule cxnclvGVsf9FxyIc0kI4 33
+s06_2026 inz1RAJiNUqlwv4BRgrd 37
+s07_2026why 3HUzdVranQJaGe20UmYL 49
+s08_29years dPwodhMP2YKyqrEc9mlQ 34
+s09_loss11 7aT5gsIoEieeWFnPUxVa 34
+s10_verdict1 gSckR1JSEPENKZHRJ9wI 18
+s11_sub VlsOZzZUvpH2ajP04pOY 29
+s12_long_q qGR6WyXcQp1suWKNVJjJ 36
+s13_long_a PpjEUv8kPtaqyFySYncc 43
+s14_boxpi p1N7XuSlheIzXcsEWCln 44
+s15_verdict2 mjNnEHJTqd60OTNK1VbZ 25
+s16_vs_q sIvVThUF45ZXsaAKeBaf 32
+s17_vs_a gdek0XMVcyk2XtRdsin9 43
+s18_verdict3 NHj9VSO00GVvgI9yXvNG 29
+s19_twist 6xGKdWj4QXvTVOMb87lt 35
+s20_recover FFQ77rD9wH656Gm6KzTT 55
+s21_graham uj90R6OzQzIUalZhezkP 41
+s22_summary v5D4Kuf6aDu1cj8G9o5l 45
+s23_ending P5XRQXXsS5W8sCQ15H1q 76
