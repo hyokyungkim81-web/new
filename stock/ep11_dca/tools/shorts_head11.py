@@ -168,7 +168,7 @@ class Short:
               'function up(s,t){tl.fromTo(s,{opacity:0,y:40},{opacity:1,y:0,duration:0.45,ease:"power3.out",immediateRender:false},t);}',
               'function fade(s,t,d){tl.fromTo(s,{opacity:0},{opacity:1,duration:d,immediateRender:false},t);}',
               'function draw(s,t,d){tl.fromTo(s,{strokeDasharray:1,strokeDashoffset:1},{strokeDashoffset:0,duration:d,ease:"none",immediateRender:false},t);}',
-              'function stamp(s,t){tl.fromTo(s,{opacity:0,scale:2.4},{opacity:1,scale:1,duration:0.3,ease:"power4.in",immediateRender:false},t);}',
+              'function stamp(s,t){tl.fromTo(s,{opacity:0,scale:1.35},{opacity:1,scale:1,duration:0.3,ease:"power4.in",immediateRender:false},t);}',
               'tl.to("#grid",{x:60,y:30,duration:TOTAL,ease:"none"},0);'] + js0 + self.anim
         js.append('const CU=' + json.dumps(CU, ensure_ascii=False) + ';')
         js.append('const CNT=' + json.dumps(self.cnt, ensure_ascii=False) + ';')
@@ -208,6 +208,6 @@ def mix(sh):
     subprocess.run(['ffmpeg', '-y', '-v', 'error'] + ins + ['-filter_complex', ';'.join(fc), '-map', '[o]', '-ar', '48000', sh.dir + 'audio/mix.wav'], check=True)
 
 def endcard(id_, q, sub='적립식 편 · 관련 동영상'):
-    return f'''<div class="g" id="{id_}" style="background:rgba(6,11,22,.93)"><div class="tx c" style="top:300px;font-size:56px;color:{MU}">{q}</div>
+    return f'''<div class="g" id="{id_}"><div style="position:absolute;left:-400px;top:-20px;width:1880px;height:1100px;background:rgba(6,11,22,.93)"></div><div class="tx c" style="top:300px;font-size:56px;color:{MU}">{q}</div>
 <div class="tx c" style="top:420px;font-size:100px;color:{Y}">본편에서 ▶</div><div class="tx c" style="top:590px;font-size:44px;font-weight:600">{sub}</div></div>'''
 
